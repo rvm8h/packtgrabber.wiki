@@ -18,7 +18,7 @@ Create a `.netrc` file  which contains the following lines:
 
 `password yourpassword`
 
-Keep all *.cfg as they are since Pack publishing has set up a ReCAPTCHA in its free book web page many parameters failed to work.
+Keep all *.cfg files as they are since Pack Publishing has set up a ReCAPTCHA in its free book web page many parameters failed to work now.
 
 ## Build packgrabber docker image
 In the `grabber` directory type 
