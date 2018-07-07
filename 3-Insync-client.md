@@ -22,7 +22,7 @@ go to  https://goo.gl/jv797S for getting your authorized code
 type `insync-headless start` as root   
 add account  `insync-headless add_account -a <your authorized code>  -p /home/centos/library` as root
 
-To start Insync automatically run insync-headless set_autostart yes. This will add an entry to the crontab of the user running Insync.  
+To start Insync automatically run `insync-headless set_autostart yes`. This will add an entry to the crontab of the user running Insync.  
 
 
 
