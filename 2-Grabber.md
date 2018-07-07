@@ -1,5 +1,5 @@
 ## Install Grabber in a Docker container
-### Create a pack account 
+### Create a pack Publishing account 
 Got to https://www.packtpub.com/register and create an account 
 ### Customize configFileTemplate.cfg
 only Change the login credentials 
