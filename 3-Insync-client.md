@@ -17,3 +17,11 @@ as centos user
 ## config insync client 
 type as centos user
 `insync-headless help add_account`   
+
+go to  https://goo.gl/jv797S for getting your authorized code   
+type `insync-headless start` as root   
+add account  `insync-headless add_account -a <your code>  -p /home/centos/library`    
+
+
+
+
