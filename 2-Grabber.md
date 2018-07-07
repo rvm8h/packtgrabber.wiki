@@ -25,5 +25,11 @@ In the `grabber` directory type
 
 ` docker build -t packtgrabber . `
 
+## First Test 
+on your localhost type as a user centos hit 
+ 
+ `docker run -it -v /home/centos/library:/opt/library --name mybook packtgrabber`
+
+you should see your book in `/home/centos/library directory` 
 
 
