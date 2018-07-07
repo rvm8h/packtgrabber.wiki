@@ -2,7 +2,7 @@
 That will connect you to your Google Drive 
 ## Grab and install Insync package on Centos 
 Create a new file `insync.repo` in `/etc/yum.repos.d/` 
-
+as root user
 `[insync]`  
 `name=insync repo`  
 `baseurl=http://yum.insynchq.com/centos/$releasever/`  
@@ -12,4 +12,8 @@ Create a new file `insync.repo` in `/etc/yum.repos.d/`
 `metadata_expire=120m`  
 
 and hit  
-`yum -y install insync-headless` 
+`sudo yum -y install insync-headless` 
+as centos user 
+## config insync client 
+type as centos
+`insync-headless help add_account`   
