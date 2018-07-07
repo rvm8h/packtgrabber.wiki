@@ -30,6 +30,6 @@ on your localhost type as a user centos hit
  
  `docker run -it -v /home/centos/library:/opt/library --name mybook packtgrabber`
 
-you should see your book in `/home/centos/library directory` 
+you should see your book in `/home/centos/library` directory
 
 
