@@ -15,5 +15,5 @@ and hit
 `sudo yum -y install insync-headless` 
 as centos user 
 ## config insync client 
-type as centos
+type as centos user
 `insync-headless help add_account`   
