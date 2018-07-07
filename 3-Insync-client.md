@@ -20,7 +20,8 @@ type as centos user
 
 go to  https://goo.gl/jv797S for getting your authorized code   
 type `insync-headless start` as root   
-add account  `insync-headless add_account -a <your code>  -p /home/centos/library`    
+add account  `insync-headless add_account -a <your authorized code>  -p /home/centos/library` as root
+    
 
 
 
