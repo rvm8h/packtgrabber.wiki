@@ -3,7 +3,11 @@
 Got to https://www.packtpub.com/register and create an account 
 
 ### Get your first book 
-Login to your new packt account and hit a new tab in your browser , go to 
+Login to your new packt account and hit a new tab in your browser , go to  https://www.packtpub.com/packt/offers/free-learning 
+
+get a free book and check whether your ebook is in library 
+by going to MyAccount on the right-top of your screen and select myEbook.
+  
 ### Create .netrc file
 Create a directive named `private` under `grabber` directory 
 Create a `.netrc` file  which contains the following lines: 
