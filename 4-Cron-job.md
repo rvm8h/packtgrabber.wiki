@@ -4,3 +4,6 @@ if you have started insync as root type
 
 you can cron job log file in  
 `cat /var/spool/mail/centos`
+
+all errors are in  
+`cat /home/centos/log/packt.log`
