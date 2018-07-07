@@ -1,6 +1,9 @@
 ## Install Grabber in a Docker container
 ### Create a pack Publishing account 
 Got to https://www.packtpub.com/register and create an account 
+
+### Get your first book 
+Login to your new packt account and hit a new tab in your browser , go to 
 ### Create .netrc file
 Create a directive named `private` under `grabber` directory 
 Create a `.netrc` file  which contains the following lines: 
