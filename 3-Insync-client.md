@@ -1,5 +1,5 @@
 ## Install an Insync client 
-That will connect you to your Google Drive 
+That will connect to your Google Drive 
 ## Grab and install Insync package on Centos 
 Create a new file `insync.repo` in `/etc/yum.repos.d/` 
 as root user
