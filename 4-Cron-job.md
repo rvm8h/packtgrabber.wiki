@@ -6,4 +6,15 @@ you can cron job log file in
 `cat /var/spool/mail/centos`
 
 all errors are in  
-`cat /home/centos/log/packt.log`
+`cat /home/centos/log/packt.log`  
+
+## install crontab 
+type   
+`crontab cronfile` 
+That will install a cron job which runs a docker run and execute the script every ten minutes 
+## Check 
+type  
+`grep CRON /var/log/cron`  
+That will check all command launch by the cron job scheduler  
+and check the script log file   
+`vi /home/centos/log/packt.log`
