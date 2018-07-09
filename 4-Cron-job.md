@@ -18,3 +18,9 @@ type
 That will check all commands launch by the cron job scheduler  
 and check the script log file   
 `vi /home/centos/log/packt.log`
+
+## Troubleshooting
+Sometime docker run failed to extract all book from your packt library web site this is due to 
+
+
+
