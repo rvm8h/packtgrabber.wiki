@@ -15,6 +15,6 @@ That will install a cron job which runs a docker run and execute the script ever
 ## Check 
 type  
 `grep CRON /var/log/cron`  
-That will check all command launch by the cron job scheduler  
+That will check all commands launch by the cron job scheduler  
 and check the script log file   
 `vi /home/centos/log/packt.log`
